@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the Java4Shell exposure checker, built by OVIA from the CVE watch: a local, offline checker for CVE-2026-114938 that answers one question for a machine or an inventory line, whether the vulnerable OpenJDK Base64 path can be reached there. The checker runs on the operator's own estate, makes no network calls, and nothing supplied to it leaves the machine.
 
