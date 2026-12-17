@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur d'exposition Java4Shell, construit par OVIA à partir de la veille CVE : un vérificateur local et hors ligne pour CVE-2026-114938 qui répond à une seule question, pour une machine ou une ligne d'inventaire, à savoir si le chemin Base64 vulnérable d'OpenJDK peut être atteint à cet endroit. Le vérificateur s'exécute sur le parc de l'opérateur, ne fait aucun appel réseau, et rien de ce qui lui est fourni ne quitte la machine.
 
