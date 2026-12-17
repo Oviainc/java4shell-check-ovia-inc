@@ -175,4 +175,4 @@ python3 -m unittest test_java4shell_check -v
 
 Des questions ?
 
-Licence : développé par OVIA ; la couverture commerciale continue est concédée sous licence par l'intermédiaire de PSICAN INC, selon des modalités de redevance de licence ou mensuelles. L'outil lui-même n'est pas vendu.
+Licence : développé par OVIA ; OVIA conserve tous les droits de licence. La couverture commerciale est concédée sous licence directement par OVIA, selon des modalités de redevance de licence ou mensuelles. L'outil lui-même n'est pas vendu.
