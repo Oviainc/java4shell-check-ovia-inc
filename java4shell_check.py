@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # Copyright (c) 2026 OVIA. All rights reserved.
-# Developed and owned by OVIA. Licensed to PSICAN INC for commercial
-# distribution on licence-fee or monthly terms only. The tool is
-# licensed, not sold; no ownership or licensing rights are transferred.
+# Developed and owned by OVIA. OVIA retains all licensing rights.
+# Licensed directly by OVIA on licence-fee or monthly terms only.
+# The tool is licensed, not sold; no ownership is transferred.
 """
 Java4Shell exposure checker -- CVE-2026-114938.
 
