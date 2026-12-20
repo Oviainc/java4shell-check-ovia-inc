@@ -1,5 +1,20 @@
 # Java4Shell Check, an OVIA original
 
+Check whether a Java runtime is exposed to CVE-2026-114938 (Java4Shell), the OpenJDK HotSpot Base64 heap overflow that only fires where AVX-512 and BMI2 meet.
+
+Sample output, manual mode on an affected runtime (trimmed):
+
+```text
+CVE: CVE-2026-114938 (Java4Shell)
+Java version checked: 17.0.21.0.3
+Version class: affected
+Architecture: x86_64
+VERDICT: EXPOSED
+Reason: Affected Java version on x86-64 with all four required processor features present: avx512f, avx512bw, avx512vbmi, bmi2.
+```
+
+Run it: `python3 java4shell_check.py --input "version=17.0.21.0.3; arch=x86_64; flags=avx512f,avx512bw,avx512vbmi,bmi2"`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
